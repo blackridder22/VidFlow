@@ -3,7 +3,7 @@ import { IG_GraphQLResponseDto } from "@/features/api/_dto/instagram";
 
 import querystring from "querystring";
 
-function generateRequestBody(shortcode: string) {
+export function generateRequestBody(shortcode: string) {
   return querystring.stringify({
     av: "0",
     __d: "www",
@@ -25,7 +25,7 @@ function generateRequestBody(shortcode: string) {
     jazoest: "2946",
     __spin_r: "1021613311",
     __spin_b: "trunk",
-    __spin_t: "1743852001",
+    __spin_t: Math.floor(Date.now() / 1000).toString(),
     __crn: "comet.igweb.PolarisPostRoute",
     fb_api_caller_class: "RelayModern",
     fb_api_req_friendly_name: "PolarisPostActionLoadPostQueryQuery",
